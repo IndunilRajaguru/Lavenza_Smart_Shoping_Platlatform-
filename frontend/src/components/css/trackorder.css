@@ -1,0 +1,111 @@
+.track-order {
+    min-height: 100vh;
+    background: #f8f4ff;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.track-order h1 {
+    text-align: center;
+    color: #6a1b9a;
+    margin-bottom: 30px;
+}
+
+
+.order-box {
+
+    width: 600px;
+    max-width: 90%;
+    background: white;
+    margin: auto;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.order-box h2 {
+
+    color: #7b1fa2;
+    margin-bottom: 30px;
+
+}
+
+
+.timeline {
+
+    position: relative;
+    margin-left: 20px;
+
+}
+
+
+.timeline::before {
+
+    content: "";
+    position: absolute;
+
+    left: 12px;
+    top: 0;
+
+    width: 3px;
+    height: 100%;
+
+    background: #d8b4fe;
+
+}
+
+
+.step {
+
+    position: relative;
+
+    padding-left: 45px;
+    margin-bottom: 35px;
+
+}
+
+
+.step::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 2px;
+    top: 5px;
+
+    width: 20px;
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: #d8b4fe;
+
+}
+
+
+.step.active::before {
+
+    background: #8e44ad;
+
+}
+
+
+.step h3 {
+
+    color: #6a1b9a;
+    margin: 0;
+
+}
+
+
+.step p {
+
+    color: #555;
+    margin-top: 8px;
+
+}
